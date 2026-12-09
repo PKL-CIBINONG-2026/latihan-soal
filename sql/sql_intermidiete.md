@@ -1,4 +1,4 @@
-# Modul Latihan SQL Lanjutan (Peserta PKL - Level 3x)
+# Modul Latihan SQL Lanjutan
 
 ## Studi Kasus: Sistem Order & Logistik Multi-Gudang "NusaMart"
 
